@@ -1,66 +1,130 @@
-# Sumit Bera — Portfolio
+# 🚀 Sumit Bera — Portfolio
 
-A premium, single-page developer/data-analyst portfolio built with React + Vite. Dark plum background with a neon lime + warm peach accent palette, glowing HUD-style corner brackets on every card, scroll-spy navigation, and click-to-view credential modals for real achievements and certificates.
+A premium, single-page **Developer & Data Analyst Portfolio** built with **React + Vite**. It features a modern dark theme with neon accents, interactive UI components, smooth animations, project showcases, achievements, certifications, and responsive design.
 
-## Features
+## ✨ Features
 
-- **Sticky nav** with a sliding active-tab indicator and mobile hamburger menu
-- **Skills** section with category tabs, animated proficiency bars, and a stable, flicker-free hover/tap interaction
-- **Projects** with premium cards and a detail modal (features, role, stack, links)
-- **Education** timeline, **Achievements**, and an **Experience** (internship) section — both with real certificate images that open full-size in a modal on click
-- **Contact** section with a copy-to-clipboard email button and a pre-filled mailto form
-- Scroll-reveal animations, a reading-progress bar, and a "back to top" button
-- No external CSS framework — all styling is plain CSS-in-JS (a single template string), so there's nothing extra to configure
+* Sticky navigation with active section indicator
+* Responsive design for desktop, tablet, and mobile
+* Interactive Skills section with animated proficiency bars
+* Premium Project cards with detailed modal view
+* Education timeline
+* Achievements & Certifications with image preview
+* Internship & Experience section
+* Contact section with copy-to-clipboard email
+* Smooth scrolling animations
+* Reading progress bar
+* Back-to-top button
+* Built without any external CSS framework
 
-## Tech Stack
+---
 
-- [React 18](https://react.dev/)
-- [Vite](https://vitejs.dev/) — build tool & dev server
-- [lucide-react](https://lucide.dev/) — icon set
+## 🛠 Tech Stack
 
-## Getting Started
+* React 18
+* Vite
+* JavaScript (ES6+)
+* HTML5
+* CSS3
+* Lucide React
+
+---
+
+## 🚀 Getting Started
+
+### Clone the repository
 
 ```bash
-# 1. Install dependencies
+git clone https://github.com/sumit-bera-0805/sumit-portfolio.git
+```
+
+### Navigate to the project
+
+```bash
+cd sumit-portfolio
+```
+
+### Install dependencies
+
+```bash
 npm install
+```
 
-# 2. Run the dev server
+### Start the development server
+
+```bash
 npm run dev
+```
 
-# 3. Build for production
+Visit:
+
+```text
+http://localhost:5173
+```
+
+### Build for Production
+
+```bash
 npm run build
+```
 
-# 4. Preview the production build locally
+### Preview Production Build
+
+```bash
 npm run preview
 ```
 
-The dev server runs at `http://localhost:5173` by default.
+---
 
-## Project Structure
+## 📂 Project Structure
 
-```
+```text
 sumit-portfolio/
-├── index.html          # HTML entry point
+├── public/
+├── src/
+│   ├── assets/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── ...
+├── index.html
 ├── package.json
 ├── vite.config.js
-├── src/
-│   ├── main.jsx         # React root
-│   └── App.jsx          # Entire portfolio (data + components + styles)
 └── README.md
 ```
 
-All content — name, bio, skills, projects, education, achievements, and the internship certificate — lives in constants near the top of `src/App.jsx`. Update those to change the site's content; no other files need to change for content edits.
+---
 
-> Note: the achievement and certificate photos are embedded directly in `App.jsx` as base64 data URIs for portability. For a larger portfolio with many images, moving them into `src/assets/` and importing them normally would keep the component file smaller.
+## 🌐 Live Demo
 
-## Deployment
+🔗 **Portfolio:** https://your-portfolio-link.vercel.app
 
-This is a static Vite app, so it deploys anywhere that serves static files:
+> Replace the above URL with your deployed portfolio link.
 
-- **Vercel** — import the repo, framework preset "Vite", no config needed
-- **Netlify** — build command `npm run build`, publish directory `dist`
-- **GitHub Pages** — run `npm run build`, then deploy the `dist/` folder (e.g. with the `gh-pages` package or GitHub Actions)
+---
 
-## License
+## 👨‍💻 About Me
 
-Personal portfolio — feel free to fork the structure for your own site, but please swap out the content and images for your own.
+I'm **Sumit Bera**, a B.Tech Computer Science & Engineering student at BIT Sindri with interests in **Full Stack Development, Data Analytics, AI, and Machine Learning**. I enjoy building modern web applications and solving real-world problems through technology.
+
+---
+
+## 📬 Contact
+
+* **Name:** Sumit Bera
+* **Email:** [sumitbera89@gmail.com](mailto:sumitbera89@gmail.com)
+* **GitHub:** https://github.com/sumit-bera-0805
+* **LinkedIn:** https://www.linkedin.com/in/sumit-bera-715966282
+
+---
+
+## ⭐ Support
+
+If you found this project useful, consider giving it a **⭐ Star** on GitHub.
+
+---
+
+## 📄 License
+
+This project is created for my personal portfolio.
+
+Feel free to use the project structure for learning or inspiration, but please replace the content, images, and personal information with your own before publishing.
