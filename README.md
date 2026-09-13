@@ -96,9 +96,7 @@ sumit-portfolio/
 
 ## 🌐 Live Demo
 
-🔗 **Portfolio:** https://your-portfolio-link.vercel.app
-
-> Replace the above URL with your deployed portfolio link.
+🔗 **Portfolio:** sumit-portfolio-pink.vercel.app
 
 ---
 
